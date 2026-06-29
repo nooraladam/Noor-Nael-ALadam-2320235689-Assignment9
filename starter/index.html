@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>My To-Do List</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <h1>My To-Do List</h1>
+    <p>Stay organized and productive</p>
+
+    <!-- Input Section -->
+    <div>
+        <input type="text" id="todo-input" placeholder="What needs to be done?">
+        <button id="add-btn">Add</button>
+    </div>
+
+    <!-- Filter Buttons -->
+    <div class="filter-container">
+        <button id="filter-all">All</button>
+        <button id="filter-active">Active</button>
+        <button id="filter-completed">Completed</button>
+        <button id="clear-completed">Clear Completed</button>
+    </div>
+
+    <!-- Tasks List -->
+    <ul id="todo-list">
+        <!-- Tasks will be dynamically added here using JavaScript -->
+    </ul>
+
+    <!-- Task Counter -->
+    <p><span id="count">0</span> tasks remaining</p>
+
+    <footer>
+        <p>Al-Aqsa University — Noor Nael ALadam - Mr. Emad Iyad Abu Selmiya</p>
+    </footer>
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>
